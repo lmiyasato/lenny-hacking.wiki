@@ -1,1 +1,1 @@
-Welcome to the lenny-hacking wiki!
+Welcome to the lenny-hacking wiki of Hackthebox boxes!
