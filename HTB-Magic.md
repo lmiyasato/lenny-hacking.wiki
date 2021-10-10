@@ -27,8 +27,7 @@
     Show tweaked php reverse shell using hexeditor:
     tweak php reverse shell to add in magic number of “FF D8 FF DB” into first 4 bytes using hexeditor
 
-
-![image](uploads/14e6a2af1c8aa8dea2dfa3eb63c330d8/image.png)
+![](https://gitlab.com/lmiyasato/hacking/-/wikis/uploads/14e6a2af1c8aa8dea2dfa3eb63c330d8/image.png)
 
 Right click on the image in the libarry to get the URL of the shell.
 
